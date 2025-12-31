@@ -13,7 +13,7 @@ const PORT = process.env.PORT || 3000;
 await connectDB();
 
 // Middleware setup
-const allowedOrigins = ['http://localhost:5173'];
+const allowedOrigins = ['http://localhost:5173', 'https://mern-authentication-client-one.vercel.app'];
 app.use(express.json());
 app.use(cookieParser());
 app.use(cors({ origin: allowedOrigins, credentials: true }));
